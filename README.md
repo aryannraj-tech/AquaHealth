@@ -2,6 +2,10 @@
 
 A browser-based educational prototype for recording, exploring and screening water sample readings.
 
+## Live Demo
+
+[Launch AquaHealth](https://aryannraj-tech.github.io/AquaHealth/)
+
 ## Features
 
 - Record sample IDs, water sources, pH and turbidity values.
